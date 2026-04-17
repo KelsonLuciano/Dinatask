@@ -8,7 +8,7 @@ body{
 }
 
 .funil{
-    margin-top: 10%;
+    margin: 10% 20% 0%;
     display: flex;
     justify-content: center;
 }
@@ -21,10 +21,11 @@ body{
     box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.2);
     border-radius: 15px;
     padding: 20px;
-    width: 30vw;
+    width: 30vh;
     margin: 0vw 10vw;
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
+    color: black;
 }
 
 #adicionar{
@@ -34,4 +35,17 @@ body{
     margin-right: 30px;
     padding: 10px;
     font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.card {
+  width: 300px;
+  height: 200px;
+  background-color: lightblue;
+  transition: transform 0.3s ease-in-out; 
+}
+
+.mover-direita {
+  transform: translateX(100px);
 }

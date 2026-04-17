@@ -4,14 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <title>Dinatask</title>
 </head>
 <body>
+
     <div class="funil" class="d-grid gap-2 d-md-flex justify-content-md-end">
         <etapa class="etp">Pendente</etapa>
         <etapa class="etp">Em andamento</etapa>
         <etapa class="etp">Concluído</etapa>
     </div>
+
     <button class="btn btn-primary" type="button" id="adicionar">+Criar</button>
+    
+    <div id="containerInput" style="display: none; margin-top: 10px;">
+        <input type="text" id="inputCard" onchange="chamar()" placeholder="Digite o conteúdo do card...">
+        <button id="btnSalvar">Salvar</button>
+    </div>
+    
+    <div class="card" id="cardContainer" style="width: 18rem;"></div>
+    
+    <script src="script.js"></script>
 </body>
 </html>
